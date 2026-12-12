@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Jubaraj Khan 👋
 
-<!--
-**jubarajkhan5445/jubarajkhan5445** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | Software Engineering Student
 
-Here are some ideas to get you started:
+I'm an undergraduate Software Engineering student at **Daffodil International University, Bangladesh**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about software development, problem-solving, and exploring emerging technologies. Currently, I'm strengthening my programming fundamentals and building practical projects.
+
+### 🚀 Currently Learning
+- C Programming
+- Python
+- Data Structures & Algorithms
+- HTML, CSS & JavaScript
+- MySQL
+- Git & GitHub
+
+### 💻 Featured Project
+**Stock & Inventory Management System**
+
+A menu-driven application developed using C programming and file handling.
+
+### 🌐 Connect With Me
+- [GitHub](https://github.com/jubarajkhan5445)
+- [LinkedIn](https://linkedin.com/in/jubaraj-khan-5463a3386)
+- [Portfolio](https://jubarajkhan5445.github.io/)
+
+---
+
+*Learning, building, and growing every day.*
