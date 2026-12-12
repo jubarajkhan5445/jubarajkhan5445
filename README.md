@@ -31,6 +31,44 @@ A menu-driven application developed using C programming and file handling.
 
 ---
 
+
+---
+
+## 🛠️ Technical Skills & Tools
+
+### 💻 Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,python,js" />
+</p>
+
+### 🌐 Web Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+### 🗄️ Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### ⚙️ Tools & Technologies
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+</p>
+
+### 📚 Currently Exploring
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Artificial Intelligence
+- Machine Learning
+
+---
+
+<p align="center">
+  <i>Learning, building, and growing every day. 🚀</i>
+</p>
+
+
 ## 📊 GitHub Statistics
 
 <p align="center">
