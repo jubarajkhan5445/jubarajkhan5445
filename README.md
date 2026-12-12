@@ -27,3 +27,24 @@ A menu-driven application developed using C programming and file handling.
 ---
 
 *Learning, building, and growing every day.*
+
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jubarajkhan5445&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jubarajkhan5445&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=jubarajkhan5445&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 💡 My Goal
+Building strong foundations in Software Engineering and exploring Artificial Intelligence.
